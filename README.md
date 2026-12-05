@@ -30,6 +30,6 @@ Docフォルダーにあるmci-doc.txtを参考にしてください。
 初版
 
 ---
-(C) 2022, Yoshimasa Kusaka
+(C) 2023, NPO Game Preservation Society (作成：日下 義政 / Yoshimasa Kusaka)
 
 [ゲーム保存協会](https://www.gamepres.org/)
